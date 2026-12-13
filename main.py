@@ -33,3 +33,10 @@ while player1 < 100 and player2 < 100:
     print("FINAL Positions:")
     print("Player 1 position:", player1)
     print("Player 2 position:", player2)
+print("--------------------------------")
+print("GAME OVER!")
+
+if player1 >= 100:
+    print("Player 1 wins!")
+elif player2 >= 100:
+    print("Player 2 wins!")
