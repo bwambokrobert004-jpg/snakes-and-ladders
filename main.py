@@ -3,6 +3,22 @@ import random
 player1 = 0
 player2 = 0
 
+ladders = {
+    3: 22,
+    8: 30,
+    20: 41,
+    28: 84,
+    50: 67,
+}
+
+snakes = {
+    27: 5,
+    40: 3,
+    54: 31,
+    66: 45,
+    99: 12
+}
+
 print("WELCOME TO SNAKES AND LADDERS!")
 print("--------------------------------")
 
